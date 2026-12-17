@@ -7,4 +7,4 @@
 # class 
 Class ID เช่น 1
 Class Name :somdej_khaipla_luean 
-ตำหนิ : 6 จุด
+Defect : 6 จุด
